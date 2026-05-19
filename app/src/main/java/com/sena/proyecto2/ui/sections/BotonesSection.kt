@@ -22,11 +22,12 @@ fun BotonesSection(){
             modifier = Modifier
                 .border(
                     width = 2.dp,
-                    color = Color.Magenta,
+                    color = Color.Blue,
                     shape = RoundedCornerShape(8.dp)
                 ),
             colors = ButtonDefaults.buttonColors(
-                contentColor = Color.Magenta
+                containerColor = Color.White,
+                contentColor = Color.Blue
             )
 
         ) {
@@ -37,14 +38,8 @@ fun BotonesSection(){
 
         Button(
             onClick = {},
-            modifier = Modifier
-                .border(
-                    width = 2.dp,
-                    color = Color.Magenta,
-                    shape = RoundedCornerShape(8.dp)
-                ),
             colors = ButtonDefaults.buttonColors(
-                containerColor = Color.Magenta,
+                containerColor = Color.Blue,
                 contentColor = Color.White
             )
 
